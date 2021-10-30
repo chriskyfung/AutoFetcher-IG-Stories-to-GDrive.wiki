@@ -1,4 +1,4 @@
-* [Downloading Instagram Photos to your Google Drive using Google Apps Script - Google Apps Script Tutorial](https://sites.google.com/site/appsscripttutorial/home/downloading-instagram-photos-to-your-google-drive-using-google-apps-script)
+* [Downloading Instagram Photos to your Google Drive using Google Apps Script - Written by Waqar Ahmad](https://sites.google.com/site/appsscripttutorial/home/downloading-instagram-photos-to-your-google-drive-using-google-apps-script)
 
   What it does:
 
