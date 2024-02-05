@@ -11,4 +11,4 @@
 | URL Fetch response size                  | 50 MB / call                                                 | 50 MB / call              |
 | Documents created                        | 250 / day                                                    | 1,500 / day               |
 
-📄 See [Quotas for Google Services  |  Apps Script  |  Google Developers](https://developers.google.com/apps-script/guides/services/quotas).
+📄 See [Quotas for Google Services  |  Apps Script  |  Google Developers](https://developers.google.com/apps-script/guides/services/quotas) for more details.
